@@ -1,0 +1,17 @@
+{
+  "client_id": "https://raw.githubusercontent.com/esenilsson/esenilsson.github.io/master/things-mcp-oauth-client.json",
+  "client_name": "Hermes Agent",
+  "redirect_uris": [
+    "http://localhost:27890/callback",
+    "http://127.0.0.1:27890/callback"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "todos:write"
+}
