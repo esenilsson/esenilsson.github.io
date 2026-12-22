@@ -1,5 +1,5 @@
 {
-  "client_id": "https://raw.githubusercontent.com/esenilsson/esenilsson.github.io/things-mcp-oauth-client/things-mcp-oauth-client.json",
+  "client_id": "https://www.letsnoteat.com/things-mcp-oauth-client.json",
   "client_name": "Hermes Agent",
   "redirect_uris": [
     "http://localhost:27890/callback",
